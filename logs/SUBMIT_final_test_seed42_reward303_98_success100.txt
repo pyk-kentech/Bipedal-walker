@@ -1,0 +1,33 @@
+Loaded: checkpoints/KEEP_seed42_mean304.pt
+Success rule: episode reward >= 300
+Test episode   1 | Reward    301.77 | Success 1
+Test episode   2 | Reward    303.64 | Success 1
+Test episode   3 | Reward    305.09 | Success 1
+Test episode   4 | Reward    305.08 | Success 1
+Test episode   5 | Reward    306.48 | Success 1
+Test episode   6 | Reward    306.45 | Success 1
+Test episode   7 | Reward    304.18 | Success 1
+Test episode   8 | Reward    303.99 | Success 1
+Test episode   9 | Reward    306.37 | Success 1
+Test episode  10 | Reward    305.76 | Success 1
+Test episode  11 | Reward    303.23 | Success 1
+Test episode  12 | Reward    302.94 | Success 1
+Test episode  13 | Reward    301.26 | Success 1
+Test episode  14 | Reward    302.09 | Success 1
+Test episode  15 | Reward    300.75 | Success 1
+Test episode  16 | Reward    305.62 | Success 1
+Test episode  17 | Reward    304.08 | Success 1
+Test episode  18 | Reward    305.08 | Success 1
+Test episode  19 | Reward    303.41 | Success 1
+Test episode  20 | Reward    303.65 | Success 1
+Test episode  21 | Reward    300.00 | Success 1
+Test episode  22 | Reward    306.09 | Success 1
+Test episode  23 | Reward    305.55 | Success 1
+Test episode  24 | Reward    304.23 | Success 1
+Test episode  25 | Reward    302.70 | Success 1
+Test episode  26 | Reward    302.41 | Success 1
+Test episode  27 | Reward    306.58 | Success 1
+Test episode  28 | Reward    304.44 | Success 1
+Test episode  29 | Reward    303.77 | Success 1
+Test episode  30 | Reward    302.72 | Success 1
+Mean 303.98 | Std 1.75 | Min 300.00 | Max 306.58 | Success rate 100.00%
